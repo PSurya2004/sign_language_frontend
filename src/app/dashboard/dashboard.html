@@ -1,0 +1,52 @@
+<div class="dashboard-container">
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="logo">
+      <span class="brand">Sign Speak</span>
+    </div>
+    <div class="profile">
+      <span>Welcome, Admin</span>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="dashboard-content">
+    <h2>Dashboard</h2>
+
+    <div class="card-grid">
+
+      <div class="card" (click)="runScript()">
+        <div class="icon">🖐</div>
+        <h3>Sign to Text</h3>
+        <p>Convert sign language into readable text</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Analytics</h3>
+        <p>View recognition performance reports</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">⚙</div>
+        <h3>Settings</h3>
+        <p>Manage system configurations</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📁</div>
+        <h3>History</h3>
+        <p>View previous conversion logs</p>
+      </div>
+
+    </div>
+
+    <div class="output-box" *ngIf="output">
+      <h4>Output:</h4>
+      <p>{{output}}</p>
+    </div>
+
+  </div>
+
+</div>

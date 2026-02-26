@@ -1,0 +1,52 @@
+<div class="login-container">
+
+  <!-- LEFT SIDE IMAGE -->
+  <div class="left-panel">
+    <img src="/SignSpeak.png" alt="Sign Speak" />
+  </div>
+
+  <!-- RIGHT SIDE LOGIN -->
+  <div class="right-panel">
+    <div class="login-card">
+
+      <h2>Sign Speak</h2>
+      <p class="subtitle">Welcome Back</p>
+
+      <form (ngSubmit)="login()">
+
+        <div class="input-group">
+          <label>Username</label>
+          <input
+            type="text"
+            [(ngModel)]="username"
+            name="username"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input
+            type="password"
+            [(ngModel)]="password"
+            name="password"
+            required
+          />
+        </div>
+
+        <button type="submit">Login</button>
+
+      </form>
+
+      <p class="message">{{message}}</p>
+
+      <!-- 🔥 Register Link -->
+      <p class="register-link">
+        Don't have an account?
+        <a routerLink="/register">Register</a>
+      </p>
+
+    </div>
+  </div>
+
+</div>
